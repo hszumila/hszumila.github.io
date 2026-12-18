@@ -1,0 +1,49 @@
+/* ==========================================================================
+   PUBLICATIONS LIST
+   ========================================================================== */
+
+.pub-nav a,
+.pub-links a {
+  display: inline-block;
+  margin: 0 0.4em 0.4em 0;
+  padding: 0.15em 0.7em;
+  font-size: $type-size-6;
+  text-decoration: none;
+  border: 1px solid var(--global-border-color);
+  border-radius: $border-radius;
+
+  &:hover {
+    border-color: var(--global-link-color-hover);
+  }
+}
+
+.pub-category,
+.pub-year {
+  scroll-margin-top: 5em; /* keep headings clear of the fixed masthead */
+}
+
+.pub-year {
+  margin: 1.5em 0 0.75em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.archive .pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pub-item {
+  margin-bottom: 1.25em;
+}
+
+.pub-title {
+  font-weight: bold;
+}
+
+.pub-citation {
+  margin: 0.2em 0 0.4em;
+  font-size: $type-size-6;
+  overflow-wrap: anywhere;
+}

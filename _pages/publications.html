@@ -5,32 +5,43 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% if site.author.googlescholar %}
+  <p>You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
 {% endif %}
 
+<!-- Jump links: one per year for published papers, one per heading for other categories -->
+<nav class="pub-nav" aria-label="Jump to publications">
+  {% for category in site.publication_category %}
+    {% assign pubs = site.publications | where: "category", category[0] | reverse %}
+    {% if pubs.size > 0 %}
+      {% if category[0] == "manuscripts" %}
+        {% assign years = pubs | group_by_exp: "pub", "pub.date | date: '%Y'" %}
+        {% for year in years %}<a href="#pub-{{ year.name }}">{{ year.name }}</a>{% endfor %}
+      {% else %}
+        <a href="#pub-{{ category[0] }}">{{ category[1].title }}</a>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+</nav>
 
-
+{% for category in site.publication_category %}
+  {% assign pubs = site.publications | where: "category", category[0] | reverse %}
+  {% if pubs.size > 0 %}
+    <h2 class="pub-category" id="pub-{{ category[0] }}">{{ category[1].title }}</h2>
+    {% if category[0] == "manuscripts" %}
+      {% assign years = pubs | group_by_exp: "pub", "pub.date | date: '%Y'" %}
+      {% for year in years %}
+        <h3 class="pub-year" id="pub-{{ year.name }}">{{ year.name }}</h3>
+        <ul class="pub-list">
+          {% for pub in year.items %}{% include publication-item.html pub=pub %}{% endfor %}
+        </ul>
+      {% endfor %}
+    {% else %}
+      <ul class="pub-list">
+        {% for pub in pubs %}{% include publication-item.html pub=pub %}{% endfor %}
+      </ul>
+    {% endif %}
+  {% endif %}
+{% endfor %}

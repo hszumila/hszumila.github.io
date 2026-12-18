@@ -1,0 +1,30 @@
+{% comment %}
+  One entry on the publications page. The title links straight to the paper:
+  the journal version if there is one, otherwise arXiv.
+  Uses paperurl (journal) and slidesurl (arXiv) from the publication's front matter.
+{% endcomment %}
+{% assign pub = include.pub %}
+{% assign journal = "" %}
+{% assign arxiv = "" %}
+{% if pub.paperurl contains "arxiv.org" %}
+  {% assign arxiv = pub.paperurl %}
+{% elsif pub.paperurl %}
+  {% assign journal = pub.paperurl %}
+{% endif %}
+{% if pub.slidesurl contains "arxiv.org" %}
+  {% assign arxiv = pub.slidesurl %}
+{% elsif journal == "" and pub.slidesurl %}
+  {% assign journal = pub.slidesurl %}
+{% endif %}
+{% assign main_link = journal %}
+{% if main_link == "" %}{% assign main_link = arxiv %}{% endif %}
+{% if main_link == "" %}{% capture main_link %}{{ base_path }}{{ pub.url }}{% endcapture %}{% endif %}
+<li class="pub-item">
+  <a class="pub-title" href="{{ main_link }}">{{ pub.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>
+  {% if pub.citation %}<div class="pub-citation">{{ pub.citation | replace: "H. Szumila-Vance", "<strong>H. Szumila-Vance</strong>" | replace: "Szumila-Vance, H.", "<strong>Szumila-Vance, H.</strong>" }}</div>{% endif %}
+  <div class="pub-links">
+    {% if journal != "" %}<a href="{{ journal }}" aria-label="Journal version: {{ pub.title | escape }}">Journal</a>{% endif %}
+    {% if arxiv != "" %}<a href="{{ arxiv }}" aria-label="arXiv version: {{ pub.title | escape }}">arXiv</a>{% endif %}
+    {% if pub.bibtexurl %}<a href="{{ pub.bibtexurl }}" aria-label="BibTeX: {{ pub.title | escape }}">BibTeX</a>{% endif %}
+  </div>
+</li>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img">
+<title>Schematic of the pressure inside a proton: outward in the core, inward near the edge</title>
+<defs><radialGradient id="p" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="185">
+<stop offset="0" stop-color="#ffb03a"/><stop offset=".3" stop-color="#e8572a"/><stop offset=".53" stop-color="#8a2f5c"/><stop offset=".72" stop-color="#2b5fb0"/><stop offset=".92" stop-color="#1d3f86"/><stop offset="1" stop-color="#1d3f86" stop-opacity="0"/>
+</radialGradient></defs>
+<rect width="400" height="400" fill="#0b1026"/>
+<circle cx="200" cy="200" r="185" fill="url(#p)"/>
+<line x1="228.0" y1="200.0" x2="262.0" y2="200.0" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="288.0,200.0 262.0,216.1 262.0,183.9" fill="#fff4d6"/>
+<line x1="362.6" y1="267.4" x2="336.7" y2="256.6" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="312.7,246.7 330.6,271.5 342.9,241.7" fill="#d8f0ff"/>
+<line x1="219.8" y1="219.8" x2="243.8" y2="243.8" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="262.2,262.2 232.4,255.2 255.2,232.4" fill="#fff4d6"/>
+<line x1="267.4" y1="362.6" x2="256.6" y2="336.7" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="246.7,312.7 241.7,342.9 271.5,330.6" fill="#d8f0ff"/>
+<line x1="200.0" y1="228.0" x2="200.0" y2="262.0" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="200.0,288.0 183.9,262.0 216.1,262.0" fill="#fff4d6"/>
+<line x1="132.6" y1="362.6" x2="143.4" y2="336.7" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="153.3,312.7 128.5,330.6 158.3,342.9" fill="#d8f0ff"/>
+<line x1="180.2" y1="219.8" x2="156.2" y2="243.8" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="137.8,262.2 144.8,232.4 167.6,255.2" fill="#fff4d6"/>
+<line x1="37.4" y1="267.4" x2="63.3" y2="256.6" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="87.3,246.7 57.1,241.7 69.4,271.5" fill="#d8f0ff"/>
+<line x1="172.0" y1="200.0" x2="138.0" y2="200.0" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="112.0,200.0 138.0,183.9 138.0,216.1" fill="#fff4d6"/>
+<line x1="37.4" y1="132.6" x2="63.3" y2="143.4" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="87.3,153.3 69.4,128.5 57.1,158.3" fill="#d8f0ff"/>
+<line x1="180.2" y1="180.2" x2="156.2" y2="156.2" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="137.8,137.8 167.6,144.8 144.8,167.6" fill="#fff4d6"/>
+<line x1="132.6" y1="37.4" x2="143.4" y2="63.3" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="153.3,87.3 158.3,57.1 128.5,69.4" fill="#d8f0ff"/>
+<line x1="200.0" y1="172.0" x2="200.0" y2="138.0" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="200.0,112.0 216.1,138.0 183.9,138.0" fill="#fff4d6"/>
+<line x1="267.4" y1="37.4" x2="256.6" y2="63.3" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="246.7,87.3 271.5,69.4 241.7,57.1" fill="#d8f0ff"/>
+<line x1="219.8" y1="180.2" x2="243.8" y2="156.2" stroke="#fff4d6" stroke-width="9" stroke-linecap="round"/><polygon points="262.2,137.8 255.2,167.6 232.4,144.8" fill="#fff4d6"/>
+<line x1="362.6" y1="132.6" x2="336.7" y2="143.4" stroke="#d8f0ff" stroke-width="9" stroke-linecap="round"/><polygon points="312.7,153.3 342.9,158.3 330.6,128.5" fill="#d8f0ff"/>
+</svg>

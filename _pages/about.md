@@ -12,13 +12,17 @@ Welcome to my research site! Here you can read about my research, publications, 
 Research
 ======
 
+**Bound nucleon structure modifications**
+------
+<img src="/images/src-tango.png" alt="src" align="left" width="100"/> Nuclei are fascinating laboratories to study the strong nuclear force as it is propagated via gluons inside of protons and neutrons and leaks out to bind a nucleus together. Amazingly, the quark structure of protons and neutrons changes when they are bound in a nucleus, and this has yet to be fully explained. Many studies point to local density effects in the nucleus and connections to nucleons at short-distances. Future studies in Hall B will use the mirror nuclei <sup>3</sup>H and <sup>3</sup>He. Because the protons in one correspond to the neutrons in the other, comparing the two helps separate how protons and neutrons are each modified inside a nucleus.
+
 **Search for Color Transparency**
 ------
 <img src="/images/ct-pic.png" alt="color transparency" align="left" width="100"/> Jefferson's lab electron beam energy is well-suited for exploring Color Transparency phenomena, i.e. hadrons with quarks in a small, transverse size configuration that reduce their strong interactions in nuclei. Color Transparency lies at the cross roads between descriptions of the nucleus involving quarks and gluons and descriptions involving nucleon interactions.
 
-**Bound nucleon structure modifications**
+**Gravitational form factors**
 ------
-<img src="/images/src-tango.png" alt="src" align="left" width="100"/> Nuclei are fascinating laboratories to study the strong nuclear force as it is propagated via gluons inside of protons and neutrons and leaks out to bind a nucleus together. Amazingly, the quark structure of protons and neutrons changes when they are bound in a nucleus, and this has yet to be fully explained. Many studies point to local density effects in the nucleus and connections to nucleons at short-distances.
+<img src="/images/gff-pressure.svg" alt="schematic of the pressure inside a proton, outward in the core and inward near the edge" align="left" width="100"/> Gravitational form factors (GFFs) describe how mass, pressure, and shear forces are distributed inside protons and neutrons, including the contribution from gluons. We study them through the exclusive production of vector mesons. In Hall C, we will measure [exclusive phi electroproduction](https://arxiv.org/abs/2501.01582) in summer 2027 to study the role of strange quarks and gluons in the proton. In nuclei, we made a first exploration using [J/&psi; photoproduction in Hall D](https://arxiv.org/abs/2409.18463), with future running planned.
 
 **Detectors, optics, and readout research**
 ------
