@@ -34,4 +34,4 @@ Research
 
 **[ODU nuclear group](https://ww2.odu.edu/%7Eskuhn/NucWebsite/ODUExperimentalNuclearPhysicsGroup.html)**
 ------
-<img src="/images/odulogo.png" alt="fiu" width="100"/>
+<img class="only-light" src="/images/odulogo.png" alt="Old Dominion University" width="100"/><img class="only-dark" src="/images/odulogo-light.png" alt="Old Dominion University" width="100"/>

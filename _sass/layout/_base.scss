@@ -363,3 +363,20 @@ b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a,
       display: none;
     }
   }
+/*
+   Images that swap with the light/dark theme
+   ========================================================================== */
+
+.only-dark {
+  display: none;
+}
+
+html[data-theme="dark"] {
+  .only-light {
+    display: none;
+  }
+
+  .only-dark {
+    display: inline;
+  }
+}
